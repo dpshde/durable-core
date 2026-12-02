@@ -43,6 +43,10 @@ The machine decides real conflicts using **your** priorities and hard limits. Co
 | `evals/` | Test cases and trigger tests for the skill |
 | `card/`, `snippet.md` | Generated from `STATE_MACHINE.md` by `scripts/make_card.py` (standard library Python; PNGs use any Chromium browser). Edit the machine, then re-run the script. Fonts: Source Serif 4 and Lexend, under the SIL Open Font License. |
 
+## Decisions
+
+The settled design decisions, and why, are at the top of [`CHANGELOG.md`](CHANGELOG.md). The ones a script can check are enforced by `python3 scripts/check.py` on every push.
+
 ## How it was tested
 
 It was checked by running it on itself until nothing changed, and with blind evaluations: one agent answered 28 cases without seeing the expected answers, and a separate agent graded them strictly (about three quarters of assertions pass outright; the misses guide each revision). The smallest Claude model, given only the card, matched the expected verdicts on 5 of 6 everyday decisions and correctly knew when to open the full machine.
