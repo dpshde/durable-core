@@ -9,6 +9,16 @@ A way to decide anything, from a cup to a codebase: find what lasts, give it exa
 
 It works the same on a steel cup, a subscription, a programming language, a job offer, or a weekly date night. It's one small state machine. Every part of a thing is either **above** what's enough (trim it), **below** it (invest), **at** it (hold), or **not needed at all** (let it go). The only exception is what you do for its own sake, which it protects rather than optimizes.
 
+## Quick start
+
+```sh
+git clone https://github.com/dpshde/durable-core && cd durable-core
+mise run install                          # install the skill, create your private principle file
+mise run decide stainless steel cup       # run the machine on anything
+```
+
+Other tasks (`mise tasks` lists them): `principle` edits your priorities, `snippet` copies the card for any agent's instructions, `card` regenerates the images, `check` verifies the locked decisions, and `release vX.Y.Z` publishes a release. No mise? Each task is a one-line script in `mise.toml`, or download the latest [release](https://github.com/dpshde/durable-core/releases/latest): the skill zip, both card images, and the snippet.
+
 ## Use it yourself
 
 1. Save or print the card above (both images are 4:5, ready to share).
@@ -45,7 +55,7 @@ The machine decides real conflicts using **your** priorities and hard limits. Co
 
 ## Decisions
 
-The settled design decisions, and why, are at the top of [`CHANGELOG.md`](CHANGELOG.md). The ones a script can check are enforced by `python3 scripts/check.py` on every push.
+The settled design decisions, and why, are at the top of [`CHANGELOG.md`](CHANGELOG.md). The ones a script can check are enforced by `mise run check` (`python3 scripts/check.py`), and CI runs it on every push. Tagging a version re-renders the card and publishes a release.
 
 ## How it was tested
 

@@ -1,0 +1,46 @@
+# Durable Core CI/CD: depend on little. Python's standard library, git, gh, and the browser
+# already on GitHub's runners. No third-party actions beyond checkout.
+name: ci
+on:
+  push:
+    branches: [main]
+    tags: ["v*"]
+  pull_request:
+
+permissions:
+  contents: write
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Check the locked decisions
+        run: python3 scripts/check.py
+
+  release:
+    if: startsWith(github.ref, 'refs/tags/v')
+    needs: check
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Render the card fresh from STATE_MACHINE.md
+        run: python3 scripts/make_card.py && python3 scripts/check.py
+      - name: Package the skill
+        run: git archive --format=zip --prefix=durable-core/ -o durable-core.zip HEAD
+      - name: Publish the release
+        env:
+          GH_TOKEN: ${{ github.token }}
+          REPO: ${{ github.repository }}
+        run: |
+          cat > notes.md <<EOF
+          Find what lasts. Give it enough: no more, no less. Depend on little. Protect what you love.
+
+          - **durable-core.zip**: unzip into \`~/.claude/skills/\` (or any agent's skills folder)
+          - **front.png, back.png**: the card, ready to share
+          - **snippet.md**: paste into any agent's instructions
+
+          Locked decisions and history: https://github.com/$REPO/blob/$GITHUB_REF_NAME/CHANGELOG.md
+          EOF
+          gh release create "$GITHUB_REF_NAME" durable-core.zip card/front.png card/back.png snippet.md \
+            --title "Durable Core $GITHUB_REF_NAME" --notes-file notes.md

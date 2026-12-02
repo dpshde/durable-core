@@ -16,6 +16,12 @@ Each is settled. To reopen one, change it here in the same commit, and say why. 
 10. **Checks over prose; no ADR folder.** A failing check guards a decision better than a document. Revisit if contributors start reopening settled questions.
 
 ## History
+
+### 2026-12-02 (v9.0.0: actionable and released)
+- mise tasks: decide, install, principle, snippet, card, check, release. Each is a thin script, so nothing depends on mise.
+- CI/CD in one workflow: every push checks the locked decisions; a version tag re-renders the card on the runner and publishes a GitHub Release (skill zip, both card images, snippet). No third-party actions beyond checkout.
+- Checks (scripts/check.py) enforce the checkable locked decisions; the changelog is public, with the decisions at the top.
+- Six worked examples (EXAMPLES.md).
 ### 2026-12-02 (v9: beauty, images, distribution)
 - Beauty is a default: the calculator version is a beautiful one. Beauty felt in use raises the floor (an ugly thing met daily is STARVE); decoration that isn't felt is BLOAT. New eval: beauty_default.
 - Blind grade of v8.1: 81/112 PASS (72.3%), triggers 24/24. The recurring miss (checks living only in layer 3) is fixed by separating by condition: people use the card; the skill now has agents read the whole machine, with each layer-3 Step section as that step's checklist. The card adds "unknown, try first". Several things at once get one verdict each.

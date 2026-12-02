@@ -1,0 +1,66 @@
+# Durable Core tasks. Run `mise tasks` to list them.
+# Each task is a thin shortcut over a plain script or command, so nothing here needs mise to work.
+
+[tasks.decide]
+description = "Run the machine on anything: mise run decide stainless steel cup"
+run = """
+#!/usr/bin/env bash
+set -euo pipefail
+if [ $# -eq 0 ]; then echo 'Usage: mise run decide <anything you are deciding about>'; exit 1; fi
+if command -v claude >/dev/null; then
+  claude -p "Use the durable-core skill (or read STATE_MACHINE.md in $(pwd)). Run durable core on: $*"
+else
+  echo "No agent CLI found. Paste this into any AI chat, followed by: Run this on: $*"
+  echo
+  cat snippet.md
+fi
+"""
+
+[tasks.install]
+description = "Install as a skill (symlink into ~/.claude/skills) and create your private principle file"
+run = """
+#!/usr/bin/env bash
+set -euo pipefail
+skills="$HOME/.claude/skills"; target="$skills/durable-core"
+mkdir -p "$skills"
+if [ -e "$target" ]; then echo "already installed: $target"; else ln -s "$(pwd)" "$target"; echo "installed: $target -> $(pwd)"; fi
+principle="$HOME/.claude/durable-core/principle.md"
+if [ -e "$principle" ]; then echo "principle file exists: $principle"; else
+  mkdir -p "$(dirname "$principle")"; cp principle.example.md "$principle"
+  echo "created $principle: fill in your priorities with 'mise run principle'"
+fi
+"""
+
+[tasks.principle]
+description = "Edit your private priorities and hard limits (never stored in this repo)"
+run = '${EDITOR:-vi} "$HOME/.claude/durable-core/principle.md"'
+
+[tasks.snippet]
+description = "Copy the card as text, to paste into any agent's instructions (AGENTS.md, CLAUDE.md, ...)"
+run = """
+#!/usr/bin/env bash
+for copy in pbcopy wl-copy "xclip -selection clipboard"; do
+  if command -v ${copy%% *} >/dev/null; then $copy < snippet.md; echo "Copied snippet.md to the clipboard."; exit 0; fi
+done
+cat snippet.md
+"""
+
+[tasks.card]
+description = "Regenerate the card images and snippet from STATE_MACHINE.md"
+run = "python3 -I scripts/make_card.py"
+
+[tasks.check]
+description = "Check the locked decisions (the same check CI runs)"
+run = "python3 -I scripts/check.py"
+
+[tasks.release]
+description = "Tag a release (mise run release v9.1.0); CI then publishes the zip, images and snippet"
+run = """
+#!/usr/bin/env bash
+set -euo pipefail
+version="${1:?Usage: mise run release vX.Y.Z}"
+python3 -I scripts/check.py
+git diff --quiet && git diff --cached --quiet || { echo "Commit your changes first."; exit 1; }
+git tag -a "$version" -m "Durable Core $version" && git push origin "$version"
+echo "Tagged $version. Watch the release: gh run watch"
+"""

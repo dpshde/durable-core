@@ -1,0 +1,7 @@
+# Left out of the release zip: development and build files. The zip is just the skill, the card, and docs.
+.github export-ignore
+.gitattributes export-ignore
+scripts export-ignore
+evals export-ignore
+mise.toml export-ignore
+card/*.svg export-ignore

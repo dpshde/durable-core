@@ -33,7 +33,8 @@ PAPER = {"background": "#f4f1ea", "text": "#1d1a24", "label": "#5e537a", "muted"
 DISPLAY = ("Source Serif 4 Display", "SourceSerif4Display-Regular.ttf")
 FACES = [("Source Serif 4 Display", 400, "SourceSerif4Display-Regular.ttf"), ("Source Serif 4", 400, "SourceSerif4-Regular.ttf"),
          ("Lexend", 500, "Lexend-Medium.ttf"), ("Lexend", 400, "Lexend-Regular.ttf")]
-BROWSERS = ["/Applications/Helium.app/Contents/MacOS/Helium", "/Applications/Google Chrome.app/Contents/MacOS/Google Chrome",
+BROWSERS = ["/usr/bin/google-chrome", "/usr/bin/chromium", "/usr/bin/chromium-browser",
+            "/Applications/Helium.app/Contents/MacOS/Helium", "/Applications/Google Chrome.app/Contents/MacOS/Google Chrome",
             "/Applications/Chromium.app/Contents/MacOS/Chromium", "/Applications/Brave Browser.app/Contents/MacOS/Brave Browser"]
 TEXT = ("Source Serif 4", "SourceSerif4-Regular.ttf")
 
@@ -253,7 +254,8 @@ def render_png(svg_path):
         return
     png = svg_path.with_suffix(".png")
     with tempfile.TemporaryDirectory() as profile:
-        subprocess.run([browser, "--headless=new", "--disable-gpu", "--hide-scrollbars", f"--user-data-dir={profile}",
+        sandbox = ["--no-sandbox"] if os.environ.get("CI") else []
+        subprocess.run([browser, "--headless=new", "--disable-gpu", "--hide-scrollbars", *sandbox, f"--user-data-dir={profile}",
                         f"--window-size={W},{H}", f"--screenshot={png}", svg_path.as_uri()],
                        check=True, stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL, timeout=60)
     print(f"wrote {png.relative_to(ROOT)}")
