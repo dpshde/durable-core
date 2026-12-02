@@ -1,13 +1,27 @@
 # Durable Core
 
-A way to decide anything, from a cup to a codebase: find what lasts, give it exactly enough, depend on little, and protect what you love. Beauty is part of "enough": the aim is never just any calculator, but a beautiful one.
+**Own less, keep better, and spend your time on what you love.**
+
+Most of what we buy, subscribe to, and maintain is either too much (features we never use, subscriptions we forgot, code nobody needs) or not enough (the cheap tool that breaks, the shortcut that costs more later). Durable Core is a six-step card that tells you which, for anything: a water bottle, a streaming bill, a notes app, a codebase, a job offer.
 
 <p>
   <img src="card/front.png" width="49%" alt="Front of the card: Find what lasts. Give it enough: no more, no less. Depend on little. Protect what you love.">
   <img src="card/back.png" width="49%" alt="Back of the card: decide in six steps: time, aim, core, floor, needs, verdict.">
 </p>
 
-It works the same on a steel cup, a subscription, a programming language, a job offer, or a weekly date night. It's one small state machine. Every part of a thing is either **above** what's enough (trim it), **below** it (invest), **at** it (hold), or **not needed at all** (let it go). The only exception is what you do for its own sake, which it protects rather than optimizes.
+**What you get, every time:**
+- **One clear verdict:** trim, invest, hold, or let go, and the one move to make next.
+- **Quality first:** it tells you to buy the better thing when the cheap one would cost you more, and it favors things that are well made and a pleasure to use.
+- **Less upkeep:** it counts everything a thing depends on to keep working, and prefers what needs the least.
+- **Your time protected:** a family dinner or an evening walk is never "optimized". It cuts only the friction around what you love.
+- **In your head or with your AI agent:** a minute on the card for a purchase, or your agent on a whole repo.
+
+**What it sounds like:**
+> *Streaming:* keep one service, and rotate the others month by month.
+>
+> *A $400 knife:* yes, if you cook daily. The blade is the part that lasts, so that's where to spend.
+>
+> *Cut this repo in half:* too big for the card, so list every behavior first, then cut on a branch, one commit at a time.
 
 ## Quick start
 
