@@ -15,6 +15,8 @@ It works the same on a steel cup, a subscription, a programming language, a job 
 2. Pick one decision you're stuck on this week, and run the six steps on it.
 3. If a step stalls, or the choice can't be undone, open [`STATE_MACHINE.md`](STATE_MACHINE.md), the full machine. Its numbered sections match the six steps.
 
+See it in use: [**six worked examples**](EXAMPLES.md) (a water bottle, streaming subscriptions, a notes app, a codebase, a job offer, and a family dinner), plus prompts to try with your agent.
+
 ## Give it to your AI agent
 
 | Your agent | Do this |
@@ -37,6 +39,7 @@ The machine decides real conflicts using **your** priorities and hard limits. Co
 | `SKILL.md` | The thin wrapper that turns the machine into an agent skill |
 | `references/instances.md` | Today's translations: objects, subscriptions, software choices, codebases, commitments. Dated, and replaced as the world changes. |
 | `references/lineage.md` | Where the ideas come from: Value Engineering and TRIZ |
+| `EXAMPLES.md` | Six worked examples, one per move, and prompts to try |
 | `evals/` | Test cases and trigger tests for the skill |
 | `card/`, `snippet.md` | Generated from `STATE_MACHINE.md` by `scripts/make_card.py` (standard library Python; PNGs use any Chromium browser). Edit the machine, then re-run the script. Fonts: Source Serif 4 and Lexend, under the SIL Open Font License. |
 
