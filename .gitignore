@@ -1,0 +1,7 @@
+# Private and development files: never published
+principle.md
+IDEAS.md
+CHANGELOG.md
+evals/*-2026-*.md
+evals/results-*.md
+.DS_Store

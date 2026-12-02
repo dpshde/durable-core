@@ -1,0 +1,101 @@
+{
+  "skill": "durable-core",
+  "test_cases": [
+    {
+      "input": "stainless steel cup",
+      "should_trigger": true
+    },
+    {
+      "input": "evaluate Amazon Prime for me",
+      "should_trigger": true
+    },
+    {
+      "input": "help me min-max my subscriptions",
+      "should_trigger": true
+    },
+    {
+      "input": "cut this codebase in half without losing features",
+      "should_trigger": true
+    },
+    {
+      "input": "should I take this job offer",
+      "should_trigger": true
+    },
+    {
+      "input": "SQLite or Postgres for this project?",
+      "should_trigger": true
+    },
+    {
+      "input": "is this fixed blade worth it for daily carry",
+      "should_trigger": true
+    },
+    {
+      "input": "run durable core on this",
+      "should_trigger": true
+    },
+    {
+      "input": "Notion or Obsidian?",
+      "should_trigger": true
+    },
+    {
+      "input": "should I learn Rust or Go next",
+      "should_trigger": true
+    },
+    {
+      "input": "is it worth starting a side business",
+      "should_trigger": true
+    },
+    {
+      "input": "how do I make pasta",
+      "should_trigger": false
+    },
+    {
+      "input": "write a python script that renames files",
+      "should_trigger": false
+    },
+    {
+      "input": "what's the weather",
+      "should_trigger": false
+    },
+    {
+      "input": "explain how TCP handshakes work",
+      "should_trigger": false
+    },
+    {
+      "input": "what's 15% of 80",
+      "should_trigger": false
+    },
+    {
+      "input": "translate this paragraph into Spanish",
+      "should_trigger": false
+    },
+    {
+      "input": "which of these two headlines is funnier",
+      "should_trigger": false
+    },
+    {
+      "input": "Amazon Prime",
+      "should_trigger": true
+    },
+    {
+      "input": "is a Garmin watch worth it",
+      "should_trigger": true
+    },
+    {
+      "input": "a red barn in winter",
+      "should_trigger": false
+    },
+    {
+      "input": "Notion",
+      "should_trigger": true
+    },
+    {
+      "input": "help me review my TODO list, it's way too long",
+      "should_trigger": true
+    },
+    {
+      "input": "I'm overwhelmed by all my side projects",
+      "should_trigger": true
+    }
+  ]
+}

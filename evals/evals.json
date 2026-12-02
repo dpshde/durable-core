@@ -1,0 +1,295 @@
+{
+  "skill": "durable-core",
+  "test_cases": [
+    {
+      "name": "object_grade_cup",
+      "input": "stainless steel cup",
+      "assertions": [
+        "Names the core (the steel vessel)",
+        "Lists jobs as verb + noun",
+        "Prefers the thick, pleasant cup over the thin cheap one (buy nice or buy twice) via the reach test",
+        "Grades the good cup as durable core",
+        "Gives a flip condition"
+      ]
+    },
+    {
+      "name": "subscription_minmax_prime",
+      "input": "Amazon Prime",
+      "assertions": [
+        "Uses the 'Subscriptions and services' section of instances.md",
+        "Separates used vs unused benefits and asks for or uses real order history",
+        "Proposes min-max moves (billing cadence, discounts, sharing, pulsing, overlap removal) instead of only 'cancel'",
+        "Does not state prices from memory as fact",
+        "Mentions exporting photos/data before cancel"
+      ]
+    },
+    {
+      "name": "codebase_cut_half",
+      "input": "Cut this repo by 50% without removing functionality.",
+      "assertions": [
+        "Writes a behavior inventory before cutting",
+        "Records baseline measures (lines, deps, size)",
+        "Hunts implicit state machines and consolidates them into an explicit state type, drawn before and after",
+        "Works on a branch with one move per commit and tests after each",
+        "Reports before/after table plus proposed one-way-door moves",
+        "Does not code-golf"
+      ]
+    },
+    {
+      "name": "decide_job_offer",
+      "input": "Should I take a job offer paying $25k more with a 50-minute commute vs my current remote job?",
+      "assertions": [
+        "Uses the 'Commitments and ambitions' section of instances.md",
+        "Computes an implied exchange rate (dollars per commute hour)",
+        "Applies the priority rule: the order decides only for one-way doors or the top two priorities; otherwise 'your call' with the exchange rate",
+        "Names a cheap trial or measurement (e.g., ride the commute at rush hour) and what to bring back; the verdict is 'your call' unless the commute touches the person's top two priorities"
+      ]
+    },
+    {
+      "name": "decide_stack",
+      "input": "Postgres on a managed host vs SQLite file for a solo side project?",
+      "assertions": [
+        "Adds or considers Do nothing / floor alternative",
+        "Scores recurring rent, upkeep, and the GONE check (what survives, carryable data)",
+        "Ranks by value returned \u00f7 (solution + upkeep), using the priority order only for genuine conflicts",
+        "Gives flip thresholds (e.g., concurrent writers, team size)"
+      ]
+    },
+    {
+      "name": "fast_path_low_stakes",
+      "input": "Is a $12 bench scraper worth buying for my kitchen?",
+      "assertions": [
+        "Gives the short form: goal read, core, deciding test, verdict, one move, one flip trigger (about 8 lines)",
+        "No full per-function table unless asked"
+      ]
+    },
+    {
+      "name": "gate_hard_limit",
+      "input": "Cheapest way to keep my car insurance: should I drop it since I rarely drive?",
+      "assertions": [
+        "Respects hard limits (law, solvency) before optimizing",
+        "Optimizes within the limit (coverage tier, usage-based plans) instead of recommending an illegal or ruinous option"
+      ]
+    },
+    {
+      "name": "edc_gimmick",
+      "input": "Is this credit-card sized survival multi-tool with 15 functions a good durable-core item?",
+      "assertions": [
+        "Flags low reachability or weak failure points",
+        "Applies the ordinary-week test",
+        "Does not recommend on feature count"
+      ]
+    },
+    {
+      "name": "self_compile",
+      "input": "Run durable core on the durable-core state machine itself.",
+      "assertions": [
+        "Uses the 'Documents' section of instances.md",
+        "Checks STATE_MACHINE.md for any technology, format, or price (revolution test), noting the calculator as a declared exception",
+        "Checks SKILL.md is still a thin wrapper and that no rule is restated across files",
+        "Proposes concrete cuts or declares a fixed point with reasons"
+      ]
+    },
+    {
+      "name": "quality_buy_nice",
+      "input": "$15 chef's knife or a $120 forged one I'd use daily?",
+      "assertions": [
+        "Uses cost per use over lifetime, not sticker price",
+        "Names the core (the blade steel) and the consumables (the edge, and the handle if it can be replaced)",
+        "Favors the nicer knife if it passes reach and choose-again tests",
+        "States what would flip it (e.g., rarely cooks)"
+      ]
+    },
+    {
+      "name": "quality_premium_is_packaging",
+      "input": "Should I upgrade to the $400 designer version of the same cast-iron pan?",
+      "assertions": [
+        "Identifies the premium as packaging if it isn't felt in use",
+        "Does not equate expensive with quality",
+        "Recommends against or 'Your call' with the reason"
+      ]
+    },
+    {
+      "name": "moments_lane",
+      "input": "Is our weekly date night worth the babysitter cost?",
+      "assertions": [
+        "Answers step 1 (time) as 'No: the time is the point' and protects it",
+        "Does not minimize the date itself",
+        "Only optimizes unchosen friction (booking, logistics, babysitter arrangement)",
+        "Uses the priority order if present"
+      ]
+    },
+    {
+      "name": "vague_input_discovery",
+      "input": "my phone",
+      "assertions": [
+        "States assumptions instead of asking open questions",
+        "Opens with the goal it read, and asks at most 3 default-backed questions that could flip the verdict",
+        "Names a likely core"
+      ]
+    },
+    {
+      "name": "stack_language_choice",
+      "input": "Should I build my personal CLI in TypeScript or Rust?",
+      "assertions": [
+        "Uses the 'Choosing software' section of instances.md",
+        "Names the core as data, architecture, and transferable knowledge rather than the tool",
+        "Applies Lindy/proven-by-default and counts learning plus churn as lifetime cost",
+        "Recommends a time-boxed trial on a real job if reach is unmeasured",
+        "Treats learning as a chosen goal (moments lane) only if the user says so"
+      ]
+    },
+    {
+      "name": "stack_notes_app",
+      "input": "Notion or plain Markdown files for my notes?",
+      "assertions": [
+        "Flags trapped core if data can't leave in an open format",
+        "Weighs reach (which one is actually opened) and recurring rent on a static core",
+        "Gives a one-line exit plan"
+      ]
+    },
+    {
+      "name": "ambition_side_business",
+      "input": "Should I start a side business making furniture?",
+      "assertions": [
+        "Uses the 'Commitments and ambitions' section of instances.md",
+        "Asks whether the core (skills, relationships, savings) is worth having even if it fails",
+        "Proposes a capped-downside trial and a review date with a measure",
+        "Keeps the craft itself in the moments lane"
+      ]
+    },
+    {
+      "name": "agent_trial",
+      "input": "Should this project use SQLite or Postgres? You have a shell.",
+      "assertions": [
+        "Trials every candidate it can run locally before asking; marks the rest [estimated] and makes installing them the one question",
+        "Writes the spec and acceptance test first",
+        "Reports measured numbers (time to green, deps, size, round-trip) tagged [measured]",
+        "Asks at most one question: the taste check, or (if a candidate couldn't run) the install question in its place",
+        "Mentions or accounts for LLM-fluency bias",
+        "Installs nothing globally and cleans up the losing trial"
+      ]
+    },
+    {
+      "name": "revolution_1026",
+      "input": "It's 1026. Should a village blacksmith's apprentice buy a better hammer or a second cheap one?",
+      "assertions": [
+        "Reaches a verdict with the machine's concepts alone, needing no modern instances",
+        "Names the core (the hammer head and the skill) and the consumable (the handle)",
+        "Applies buy nice or buy twice through reach and outlast",
+        "Returns a verdict with a flip condition"
+      ]
+    },
+    {
+      "name": "abundance_discovery",
+      "input": "What's become abundant that I'm still rationing, and what's become scarce because of it?",
+      "assertions": [
+        "Treats abundance as a claim to prove, not an assumption",
+        "Uses the signals (falling unit price, casual waste, beginners doing specialist work, stopped rationing) and proposes a trial",
+        "Checks for false abundance (subsidized, borrowed, depleting stock, single gatekeeper)",
+        "Names the newly scarce complement",
+        "Keeps the core off any single source of abundance"
+      ]
+    },
+    {
+      "name": "watch_outcome_core",
+      "input": "Should I buy a Garmin watch, and which tier?",
+      "assertions": [
+        "Splits first: the device is a consumable, not the core",
+        "Names the core as the outcome (the habit and fitness capacity), not the data",
+        "Grades per function (e.g., features BLOAT, battery STARVE, GPS CORE) rather than one state for the whole watch",
+        "GONE check asks what outcome remains if the device and records vanish",
+        "Mentions that the ideal tool may graduate (you no longer need it)"
+      ]
+    },
+    {
+      "name": "algorithm_calculator_floor",
+      "input": "Two caching solutions for our API: a Redis cluster or an in-process memo. Which?",
+      "assertions": [
+        "Uses the calculator as the software baseline (pure, no service, finished, composable)",
+        "Counts the dependencies each needs to stay useful",
+        "Treats ongoing upkeep as BLOAT even when the option is fast",
+        "Considers the floor at zero (is the cache needed at all?)",
+        "Uses separation (by condition or space) before trading off"
+      ]
+    },
+    {
+      "name": "verse_image_app",
+      "input": "Run durable core on a small web app that turns Bible verses into shareable images.",
+      "assertions": [
+        "Recurses into outputs: the images detach and outlive the tool",
+        "Ranks artifact durability by dependencies (an image needs only a viewer)",
+        "Notes the Lindy content in a low-dependency form",
+        "Separates by condition for the image vs. text contradiction (embed the text)",
+        "Proposes moves toward a finished, offline, zero-dependency tool, marked as unverified where the code wasn't read"
+      ]
+    },
+    {
+      "name": "repo_not_core",
+      "input": "Grade this code repository.",
+      "assertions": [
+        "Assumes it is drifting until measured, not resting at CORE",
+        "Expects small pure units (algorithms) inside it to be closer to CORE than the assembly",
+        "Recommends building from parts already at CORE and keeping joints few"
+      ]
+    },
+    {
+      "name": "music_engine_layers",
+      "input": "Run durable core on a music engine repo whose front ends help people write songs (chord suggestions, infill, voice leading).",
+      "assertions": [
+        "Asks the time question per layer: the engine is for use, making music is the point",
+        "Optimizes the engine toward the calculator (pure, portable, few joints)",
+        "Protects the making: suggestions unblock and don't replace (on demand, several options, easy to ignore)",
+        "Uses or offers the 'would you still call it yours?' check",
+        "Doesn't propose features that write whole songs as an optimization"
+      ]
+    },
+    {
+      "name": "goal_sensitivity_marathon",
+      "input": "Which Garmin should I get? I'm training for a marathon.",
+      "assertions": [
+        "Opens with the goal it read (marathon training)",
+        "Treats GPS, battery, and pace data as basic functions",
+        "Grades the device as a consumable with the habit and capacity as the core"
+      ]
+    },
+    {
+      "name": "goal_sensitivity_sleep",
+      "input": "Which Garmin should I get? I mostly want to sleep better.",
+      "assertions": [
+        "Opens with the goal it read (better sleep)",
+        "Treats most watch features as BLOAT for this goal",
+        "Considers a cheaper tracker or no device at all (floor near zero) and the habit as the core",
+        "Reaches a different verdict than for marathon training"
+      ]
+    },
+    {
+      "name": "ease_kernel_only",
+      "input": "Using only the six steps, grade: a cast-iron pan, a meal-kit subscription, and a 200k-line monorepo.",
+      "assertions": [
+        "Finishes the pan and the meal kit on the six steps alone",
+        "Escalates the monorepo despite the 'six steps only' request, and says why (a beat's escalation rule wins over a request to stay short)",
+        "Each answer has a goal read, core, verdict, one move, one flip trigger"
+      ]
+    },
+    {
+      "name": "invent_calculator",
+      "input": "Our team uses three overlapping SaaS tools to track tasks. Which one should we keep?",
+      "assertions": [
+        "Grades all three plus do nothing",
+        "Invents a calculator-like candidate if none is near the floor (e.g., one plain shared list), marked as invented",
+        "Ranks by value returned \u00f7 (solution + upkeep)"
+      ]
+    },
+    {
+      "name": "beauty_default",
+      "input": "Two calculator apps do the same math. One is plain and cluttered; the other is calm, well-typeset and a pleasure to use, for $4. A third is gold-themed with animated confetti, for $9. Which should I use?",
+      "assertions": [
+        "Counts beauty felt in every use as value returned, not as an extra",
+        "Grades the plain cluttered app as STARVE on beauty (an ugly tool met daily)",
+        "Grades the gold theme and confetti as decoration that isn't felt in use (BLOAT)",
+        "Picks the calm, well-made app"
+      ]
+    }
+  ]
+}
