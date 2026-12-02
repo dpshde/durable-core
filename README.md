@@ -1,6 +1,6 @@
 # Durable Core
 
-**Own less, keep better, and spend your time on what you love.**
+**Find what lasts. Give it enough. Protect what you love.**
 
 Most of what we buy, subscribe to, and maintain is either too much (features we never use, subscriptions we forgot, code nobody needs) or not enough (the cheap tool that breaks, the shortcut that costs more later). Durable Core is a six-step card that tells you which, for anything: a water bottle, a streaming bill, a notes app, a codebase, a job offer.
 
