@@ -5,8 +5,8 @@
 Most of what we buy, subscribe to, and maintain is either too much (features we never use, subscriptions we forgot, code nobody needs) or not enough (the cheap tool that breaks, the shortcut that costs more later). Durable Core is a six-step card that tells you which, for anything: a water bottle, a streaming bill, a notes app, a codebase, a job offer.
 
 <p>
-  <img src="card/front.png" width="49%" alt="Front of the card: Find what lasts. Give it enough: no more, no less. Depend on little. Protect what you love.">
-  <img src="card/back.png" width="49%" alt="Back of the card: decide in six steps: time, aim, core, floor, needs, verdict.">
+  <picture><source media="(prefers-color-scheme: dark)" srcset="card/front-dark.jpg"><img src="card/front-light.jpg" width="49%" alt="Front of the card: Find what lasts. Give it enough: no more, no less. Depend on little. Protect what you love."></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="card/back-dark.jpg"><img src="card/back-light.jpg" width="49%" alt="Back of the card: decide in six steps: time, aim, core, floor, needs, verdict."></picture>
 </p>
 
 **What you get, every time:**
@@ -35,7 +35,7 @@ Other tasks (`mise tasks` lists them): `principle` edits your priorities, `snipp
 
 ## Use it yourself
 
-1. Save or print the card above (both images are 4:5, ready to share).
+1. Save or print the card above (4:5 images in light and dark, ready to share).
 2. Pick one decision you're stuck on this week, and run the six steps on it.
 3. If a step stalls, or the choice can't be undone, open [`STATE_MACHINE.md`](STATE_MACHINE.md), the full machine. Its numbered sections match the six steps.
 

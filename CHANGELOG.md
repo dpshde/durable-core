@@ -17,6 +17,10 @@ Each is settled. To reopen one, change it here in the same commit, and say why. 
 
 ## History
 
+### 2026-12-02 (v9.1.0: light and dark)
+- The card now comes in light (paper) and dark (night) themes, rendered at 2x (2160 x 2700) as high-quality JPEG. The README switches with the reader's color scheme.
+- Tried an engraving backdrop; dropped it (a 990 px scan smears at card size, and it added a dependency).
+
 ### 2026-12-02 (v9.0.0: actionable and released)
 - mise tasks: decide, install, principle, snippet, card, check, release. Each is a thin script, so nothing depends on mise.
 - CI/CD in one workflow: every push checks the locked decisions; a version tag re-renders the card on the runner and publishes a GitHub Release (skill zip, both card images, snippet). No third-party actions beyond checkout.

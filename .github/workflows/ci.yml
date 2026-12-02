@@ -37,10 +37,10 @@ jobs:
           Find what lasts. Give it enough: no more, no less. Depend on little. Protect what you love.
 
           - **durable-core.zip**: unzip into \`~/.claude/skills/\` (or any agent's skills folder)
-          - **front.png, back.png**: the card, ready to share
+          - **front/back, light/dark (.jpg)**: the card, ready to share
           - **snippet.md**: paste into any agent's instructions
 
           Locked decisions and history: https://github.com/$REPO/blob/$GITHUB_REF_NAME/CHANGELOG.md
           EOF
-          gh release create "$GITHUB_REF_NAME" durable-core.zip card/front.png card/back.png snippet.md \
+          gh release create "$GITHUB_REF_NAME" durable-core.zip card/*.jpg snippet.md \
             --title "Durable Core $GITHUB_REF_NAME" --notes-file notes.md
