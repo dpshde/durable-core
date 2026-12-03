@@ -17,6 +17,9 @@ Each is settled. To reopen one, change it here in the same commit, and say why. 
 
 ## History
 
+### 2026-12-03 (v10.3.8: wider crowns)
+- Each tree's crown is now broad and spreading (flattened lobes, wider than tall) instead of round, which is also the profile of a mature tree in an old stand. The crowns still overlap, and the notches between them still separate the three trees. A smaller widening was tried and dropped: at tab size it was indistinguishable from the previous mark.
+
 ### 2026-12-03 (v10.3.7: crowns that overlap)
 - Three separate trees, with the lobed crowns enlarged and pulled inward so each overlaps its neighbour, as crowns do in an old forest. Each tree keeps its own silhouette and trunk. More overlap was tried and rejected: past a point the three crowns merge back into the single canopy already ruled out.
 

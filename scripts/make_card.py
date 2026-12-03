@@ -256,17 +256,20 @@ Layer 3, the full machine for edge cases: {REPO_URL}/blob/main/STATE_MACHINE.md
 
 # ---------- the page ----------
 
-# An oldgrowth is not a tree, it is a stand: three separate trees at different heights whose crowns overlap,
-# as neighbouring crowns do in an old forest, while each keeps its own three-lobed silhouette and trunk. The
-# uneven top reads as a treeline, not a cloud; the ground line holds the trunks, so they don't read as rain.
-# Drawn solid, because at 16px only a solid silhouette survives.
+# An oldgrowth is not a tree, it is a stand: three separate trees at different heights whose broad, spreading
+# crowns overlap, as neighbouring crowns do in an old forest, while each keeps its own lobed silhouette and
+# trunk. The uneven top reads as a treeline, not a cloud; the ground line holds the trunks, so they don't read
+# as rain. Drawn solid, because at 16px only a solid silhouette survives.
 FAVICON = ('<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32">'
            '<style>*{fill:%s}@media (prefers-color-scheme:dark){*{fill:%s}}</style>'
-           '<circle cx="4.6" cy="13" r="3.3"/><circle cx="9" cy="13" r="3.3"/><circle cx="6.8" cy="9.4" r="3.6"/>'
-           '<circle cx="13.3" cy="9.8" r="3.5"/><circle cx="18.7" cy="9.8" r="3.5"/><circle cx="16" cy="5.6" r="4"/>'
-           '<circle cx="23" cy="13.2" r="3.3"/><circle cx="27.4" cy="13.2" r="3.3"/><circle cx="25.2" cy="9.6" r="3.6"/>'
-           '<path d="M5.5 13.4h2.6v14.2H5.5zM14.7 10.2h2.6v17.4h-2.6zM23.9 13.6h2.6v14H23.9z"/>'
-           '<rect x="1.6" y="27.2" width="28.8" height="2.6" rx="1.3"/></svg>')
+           '<ellipse cx="3.6" cy="13.4" rx="3.6" ry="3"/><ellipse cx="10" cy="13.4" rx="3.6" ry="3"/>'
+           '<ellipse cx="6.8" cy="13.6" rx="3.4" ry="2.9"/><ellipse cx="6.8" cy="9.6" rx="4.4" ry="3.4"/>'
+           '<ellipse cx="12.2" cy="10.1" rx="3.8" ry="3.2"/><ellipse cx="19.8" cy="10.1" rx="3.8" ry="3.2"/>'
+           '<ellipse cx="16" cy="10.4" rx="3.6" ry="3.1"/><ellipse cx="16" cy="6" rx="4.8" ry="3.8"/>'
+           '<ellipse cx="22" cy="13.6" rx="3.6" ry="3"/><ellipse cx="28.4" cy="13.6" rx="3.6" ry="3"/>'
+           '<ellipse cx="25.2" cy="13.8" rx="3.4" ry="2.9"/><ellipse cx="25.2" cy="9.8" rx="4.4" ry="3.4"/>'
+           '<path d="M5.5 14.2h2.6v13.4H5.5zM14.7 11.2h2.6v16.4h-2.6zM23.9 14.4h2.6v13.2H23.9z"/>'
+           '<rect x="0.6" y="27.2" width="30.8" height="2.6" rx="1.3"/></svg>')
 
 
 SITE_TEMPLATE = """<!DOCTYPE html>
