@@ -13,4 +13,4 @@ Use this card whenever the person asks you to decide, choose, buy, evaluate, kee
 5. **Needs:** count what it depends on to keep working. Fewer dependencies is better, and older ones are safer.
 6. **Verdict:** say the goal, the core, one move, and what would change your mind. Stuck, can't undo, or too big to hold in mind? Go to layer 3.
 
-Layer 3, the full machine for edge cases: https://github.com/dpshde/old-growth/blob/main/STATE_MACHINE.md
+Layer 3, the full machine for edge cases: https://github.com/dpshde/oldgrowth/blob/main/STATE_MACHINE.md

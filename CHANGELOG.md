@@ -12,7 +12,7 @@ Each is settled. To reopen one, change it here in the same commit, and say why. 
 6. **The time question is asked of each part:** optimize what's for use, protect what's the point. Tools unblock, never replace. Otherwise optimizing consumes the moments it serves.
 7. **Three layers: remember, decide, look up.** People use the card; agents read the whole machine. The card stays short, and blind evals showed agents skip checks that live only in layer 3. One verdict word per state. *Verdict words are checked.*
 8. **The card is generated, never hand-edited.** One source; copies drift. *Checked.*
-9. **Personal priorities live outside the repo** (`~/.claude/old-growth/principle.md`), so the repo can be shared as is. *Checked.*
+9. **Personal priorities live outside the repo** (`~/.claude/oldgrowth/principle.md`), so the repo can be shared as is. *Checked.*
 10. **Checks over prose; no ADR folder.** A failing check guards a decision better than a document. Revisit if contributors start reopening settled questions.
 
 ## History
@@ -23,7 +23,8 @@ Each is settled. To reopen one, change it here in the same commit, and say why. 
 - The front has no footer: the name and four lines, nothing else. The back keeps the link, since its step 6 points there. The accent is moss instead of violet. No logo until a job needs one.
 - The back of the card prints **oldgrowth.page**, which forwards to the repo: short, flat renewal (owe it little), chosen over clever TLDs whose first-year promos hide higher renewals.
 - New triggers: "is X old growth?" asks for a yes-or-no grade (old growth means the core is at its floor and it owes little), and the skill invoked with nothing named runs on the current context.
-- The private principle file moves to `~/.claude/old-growth/`; `mise run install` moves an existing one and replaces the old skill link. The skill still reads the old path until then.
+- **oldgrowth.page** is a single page generated from STATE_MACHINE.md by make_card.py, like the card: no framework, no build step, fonts embedded, no scroll in either direction (type is fitted to each face). Wide screens show both faces; narrow ones show one at a time. CI publishes it to GitHub Pages on every push to main, after the check that fails on stale outputs, so the page can't drift from the source. Rejected: fetching and parsing the source in the browser (a second parser that would drift, and a request on every visit).
+- The private principle file moves to `~/.claude/oldgrowth/`; `mise run install` moves an existing one and replaces the old skill link. The skill still reads the old path until then.
 
 ### 2026-12-02 (v9.1.0: light and dark)
 - The card now comes in light (paper) and dark (night) themes, rendered at 2x (2160 x 2700) as high-quality JPEG. The README switches with the reader's color scheme.
