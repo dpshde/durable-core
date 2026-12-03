@@ -17,6 +17,9 @@ Each is settled. To reopen one, change it here in the same commit, and say why. 
 
 ## History
 
+### 2026-12-03 (v10.3.6: three trees, bushier)
+- Back to three separate trees, as chosen; the closed canopy in v10.3.5 merged them, which was not asked for. Each crown is now three lobes instead of one flat oval, so each tree reads as leafy rather than as a mushroom, and the stand still reads as a treeline on a ground line.
+
 ### 2026-12-03 (v10.3.5: a fuller canopy)
 - The treeline's crowns were three separate tufts with gaps between them; the canopy now closes over all three trunks, still rising in three uneven crowns. That is also what an old-growth forest is: the crowns of the stand meet. A scalloped underside was tried first and rejected, because the arches between trunks read as a viaduct at large sizes.
 
