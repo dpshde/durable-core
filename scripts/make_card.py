@@ -256,11 +256,12 @@ Layer 3, the full machine for edge cases: {REPO_URL}/blob/main/STATE_MACHINE.md
 
 # ---------- the page ----------
 
-# One annual ring: the mark of a thing that grew slowly, and the O of Old Growth. Two rings, a plus, or a
-# second letter all turn to mush at 16px, so the mark is the single shape that survives it.
+# An oldgrowth: a broad, lobed crown on a trunk that widens at the base, not the pointed sapling every
+# other mark uses. Drawn solid, because at 16px only a solid silhouette survives. Checked in a real tab strip.
 FAVICON = ('<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32">'
-           '<style>circle{stroke:%s}@media (prefers-color-scheme:dark){circle{stroke:%s}}</style>'
-           '<circle cx="16" cy="16" r="12.2" fill="none" stroke-width="4.6"/></svg>')
+           '<style>path{fill:%s}@media (prefers-color-scheme:dark){path{fill:%s}}</style>'
+           '<path d="M16 1.9c3.3 0 6.1 1.3 7.7 3.3 1 .1 1.9.4 2.7.9 1.7 1.2 1.8 3.3.9 4.8-.5 1-1.5 1.7-2.7 2.1.1.4.2.9.2 1.3H7.2c0-.4.1-.9.2-1.3-1.2-.4-2.2-1.1-2.7-2.1-.9-1.5-.8-3.6.9-4.8.8-.5 1.7-.8 2.7-.9C9.9 3.2 12.7 1.9 16 1.9Z"/>'
+           '<path d="M14.3 13.9h3.4v9.4l5.1 4.3h-4.9L16 26.1l-1.9 1.5H9.2l5.1-4.3z"/></svg>')
 
 
 SITE_TEMPLATE = """<!DOCTYPE html>
