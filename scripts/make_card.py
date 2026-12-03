@@ -6,6 +6,7 @@ Outputs:
   card/{front,back}-{light,dark}.svg  the card as 4:5 images (front: remember; back: decide), light and dark
   card/*.jpg                     the same at 2x (2160 x 2700), rendered for sharing (needs a Chromium-based browser)
   site/index.html                oldgrowth.page: the card, and the examples from EXAMPLES.md beneath it; fonts embedded
+  site/favicon.{svg,ico}, site/apple-touch-icon.png   the mark: a stand of three trees
 
 Run after any change to layers 1 or 2, or to EXAMPLES.md:  python3 scripts/make_card.py
 Check that the outputs are current:     python3 scripts/make_card.py --check
@@ -22,7 +23,6 @@ import subprocess
 import sys
 import tempfile
 from html import escape
-from urllib.parse import quote
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
@@ -260,16 +260,23 @@ Layer 3, the full machine for edge cases: {REPO_URL}/blob/main/STATE_MACHINE.md
 # crowns overlap, as neighbouring crowns do in an old forest, while each keeps its own lobed silhouette and
 # trunk. The uneven top reads as a treeline, not a cloud; the ground line holds the trunks, so they don't read
 # as rain. Drawn solid, because at 16px only a solid silhouette survives.
+TREES = ('<ellipse cx="3.6" cy="13.4" rx="3.6" ry="3"/><ellipse cx="10" cy="13.4" rx="3.6" ry="3"/>'
+         '<ellipse cx="6.8" cy="13.6" rx="3.4" ry="2.9"/><ellipse cx="6.8" cy="9.6" rx="4.4" ry="3.4"/>'
+         '<ellipse cx="12.2" cy="10.1" rx="3.8" ry="3.2"/><ellipse cx="19.8" cy="10.1" rx="3.8" ry="3.2"/>'
+         '<ellipse cx="16" cy="10.4" rx="3.6" ry="3.1"/><ellipse cx="16" cy="6" rx="4.8" ry="3.8"/>'
+         '<ellipse cx="22" cy="13.6" rx="3.6" ry="3"/><ellipse cx="28.4" cy="13.6" rx="3.6" ry="3"/>'
+         '<ellipse cx="25.2" cy="13.8" rx="3.4" ry="2.9"/><ellipse cx="25.2" cy="9.8" rx="4.4" ry="3.4"/>'
+         '<path d="M5.5 14.2h2.6v13.4H5.5zM14.7 11.2h2.6v16.4h-2.6zM23.9 14.4h2.6v13.2H23.9z"/>'
+         '<rect x="0.6" y="27.2" width="30.8" height="2.6" rx="1.3"/>')
+# For browsers that take an SVG icon: transparent, and the colour follows the reader's theme.
 FAVICON = ('<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32">'
-           '<style>*{fill:%s}@media (prefers-color-scheme:dark){*{fill:%s}}</style>'
-           '<ellipse cx="3.6" cy="13.4" rx="3.6" ry="3"/><ellipse cx="10" cy="13.4" rx="3.6" ry="3"/>'
-           '<ellipse cx="6.8" cy="13.6" rx="3.4" ry="2.9"/><ellipse cx="6.8" cy="9.6" rx="4.4" ry="3.4"/>'
-           '<ellipse cx="12.2" cy="10.1" rx="3.8" ry="3.2"/><ellipse cx="19.8" cy="10.1" rx="3.8" ry="3.2"/>'
-           '<ellipse cx="16" cy="10.4" rx="3.6" ry="3.1"/><ellipse cx="16" cy="6" rx="4.8" ry="3.8"/>'
-           '<ellipse cx="22" cy="13.6" rx="3.6" ry="3"/><ellipse cx="28.4" cy="13.6" rx="3.6" ry="3"/>'
-           '<ellipse cx="25.2" cy="13.8" rx="3.4" ry="2.9"/><ellipse cx="25.2" cy="9.8" rx="4.4" ry="3.4"/>'
-           '<path d="M5.5 14.2h2.6v13.4H5.5zM14.7 11.2h2.6v16.4h-2.6zM23.9 14.4h2.6v13.2H23.9z"/>'
-           '<rect x="0.6" y="27.2" width="30.8" height="2.6" rx="1.3"/></svg>')
+           f'<style>*{{fill:{THEMES["light"]["label"]}}}@media (prefers-color-scheme:dark){{*{{fill:{THEMES["dark"]["label"]}}}}}</style>'
+           + TREES + '</svg>\n')
+# For everything else (favicon.ico, the home-screen icon): a PNG can't follow the theme, so the trees sit on
+# a paper tile, which reads on light and dark tab bars alike.
+TILE = ('<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32">'
+        f'<rect width="32" height="32" rx="7" fill="{THEMES["light"]["background"]}"/>'
+        f'<g transform="translate(4 4.4) scale(.75)" fill="{THEMES["light"]["label"]}">' + TREES + '</g></svg>\n')
 
 
 SITE_TEMPLATE = """<!DOCTYPE html>
@@ -286,7 +293,7 @@ SITE_TEMPLATE = """<!DOCTYPE html>
 <meta property="og:description" content="__DESC__">
 <meta property="og:image" content="__OG_IMAGE__">
 <meta name="twitter:card" content="summary_large_image">
-<link rel="icon" type="image/svg+xml" href="__FAVICON__">
+<link rel="icon" href="favicon.ico" sizes="32x32">\n<link rel="icon" href="favicon.svg" type="image/svg+xml">\n<link rel="apple-touch-icon" href="apple-touch-icon.png">
 <style>
 __FONTS__
 :root{color-scheme:light dark;__LIGHT__}
@@ -523,7 +530,6 @@ def site_html(front, back, examples):
         "__FONTS__": font_faces(), "__LIGHT__": tokens(THEMES["light"]), "__DARK__": tokens(THEMES["dark"]),
         "__BG_LIGHT__": THEMES["light"]["background"], "__BG_DARK__": THEMES["dark"]["background"],
         "__DESC__": escape(" ".join(plain(l) for l in front)), "__LINES__": "<br>".join(escape(plain(l)) for l in front),
-        "__FAVICON__": "data:image/svg+xml," + quote(FAVICON % (THEMES["light"]["label"], THEMES["dark"]["label"]), safe=""),
         "__STEPS__": steps, "__NAMES__": names, "__EXAMPLES__": articles.rstrip(), "__GRAIN__": grain,
         "__DOWN__": icon["down"], "__UP__": icon["up"],
         "__OG_IMAGE__": REPO_URL.replace("github.com", "raw.githubusercontent.com") + "/main/card/front-light.jpg",
@@ -536,9 +542,52 @@ def site_html(front, back, examples):
 
 # ---------- main ----------
 
+def find_browser():
+    return os.environ.get("BROWSER_BIN") or next((b for b in BROWSERS if Path(b).exists()), None) or shutil.which("chromium")
+
+
+def render_icons(tile_svg):
+    """favicon.ico (16, 32, 48) and apple-touch-icon.png (180), rendered from the paper tile."""
+    browser = find_browser()
+    if not browser or not (shutil.which("sips") or shutil.which("magick")):
+        print("skipped favicon.ico and apple-touch-icon.png: needs a Chromium-based browser and sips or magick")
+        return
+    with tempfile.TemporaryDirectory() as d:
+        d = Path(d)
+        page = d / "tile.html"
+        page.write_text('<!DOCTYPE html><html><body style="margin:0">'
+                        + tile_svg.replace("<svg ", '<svg width="512" height="512" style="display:block" ', 1) + "</body></html>")
+        big = d / "tile.png"
+        sandbox = ["--no-sandbox"] if os.environ.get("CI") else []
+        subprocess.run([browser, "--headless=new", "--disable-gpu", "--hide-scrollbars", "--force-device-scale-factor=1",
+                        "--default-background-color=00000000", *sandbox, f"--user-data-dir={d / 'profile'}",
+                        "--window-size=512,512", f"--screenshot={big}", page.as_uri()],
+                       check=True, stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL, timeout=60)
+
+        def scaled(size):
+            out = d / f"{size}.png"
+            cmd = (["sips", "-z", str(size), str(size), str(big), "--out", str(out)] if shutil.which("sips")
+                   else ["magick", str(big), "-resize", f"{size}x{size}", str(out)])
+            subprocess.run(cmd, check=True, stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL)
+            return out.read_bytes()
+
+        # An ICO file may hold PNG images directly: a 6-byte header, a 16-byte entry per image, then the images.
+        images = [(n, scaled(n)) for n in (16, 32, 48)]
+        head = struct.pack("<HHH", 0, 1, len(images))
+        entries, data, offset = b"", b"", 6 + 16 * len(images)
+        for n, png in images:
+            entries += struct.pack("<BBBBHHII", n, n, 0, 0, 1, 32, len(png), offset + len(data))
+            data += png
+        (ROOT / "site" / "favicon.ico").write_bytes(head + entries + data)
+        (ROOT / "site" / "apple-touch-icon.png").write_bytes(scaled(180))
+    print("wrote site/favicon.ico")
+    print("wrote site/apple-touch-icon.png")
+
+
+
 def render_png(svg_path):
     """Render with a headless Chromium browser, which honors the embedded fonts."""
-    browser = os.environ.get("BROWSER_BIN") or next((b for b in BROWSERS if Path(b).exists()), None) or shutil.which("chromium")
+    browser = find_browser()
     if not browser:
         print(f"skipped {svg_path.with_suffix('.png').name}: set BROWSER_BIN to a Chromium-based browser to render PNGs")
         return
@@ -563,7 +612,8 @@ def render_png(svg_path):
 def main():
     front, back = read_layers()
     m = {"display": Metrics(FONTS / DISPLAY[1]), "text": Metrics(FONTS / TEXT[1])}
-    outputs = {ROOT / "snippet.md": snippet(front, back), ROOT / "site" / "index.html": site_html(front, back, read_examples())}
+    outputs = {ROOT / "snippet.md": snippet(front, back), ROOT / "site" / "index.html": site_html(front, back, read_examples()),
+               ROOT / "site" / "favicon.svg": FAVICON}
     for mode, theme in THEMES.items():
         T.clear()
         T.update(theme)
@@ -580,8 +630,9 @@ def main():
     for p, body in outputs.items():
         p.write_text(body)
         print(f"wrote {p.relative_to(ROOT)}")
-        if p.suffix == ".svg":
+        if p.suffix == ".svg" and p.parent == OUT:
             render_png(p)
+    render_icons(TILE)
 
 
 if __name__ == "__main__":
