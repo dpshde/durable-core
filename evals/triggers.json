@@ -1,5 +1,5 @@
 {
-  "skill": "durable-core",
+  "skill": "old-growth",
   "test_cases": [
     {
       "input": "stainless steel cup",
@@ -31,6 +31,22 @@
     },
     {
       "input": "run durable core on this",
+      "should_trigger": true
+    },
+    {
+      "input": "run old growth on this",
+      "should_trigger": true
+    },
+    {
+      "input": "is a cast iron skillet an oldgrowth?",
+      "should_trigger": true
+    },
+    {
+      "input": "is our auth setup old growth?",
+      "should_trigger": true
+    },
+    {
+      "input": "old growth this",
       "should_trigger": true
     },
     {

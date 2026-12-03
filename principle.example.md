@@ -1,6 +1,6 @@
 # My principle (template)
 
-Copy this to `~/.claude/durable-core/principle.md` and fill it in. The Durable Core machine reads it before deciding. Keep it private.
+Copy this to `~/.claude/old-growth/principle.md` and fill it in. The Old Growth machine reads it before deciding. Keep it private.
 
 ## Priority order
 Highest first. It decides only when a choice can't be undone, or touches your top two. Otherwise the machine says "your call" and shows the trade.

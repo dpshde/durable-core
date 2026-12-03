@@ -12,10 +12,18 @@ Each is settled. To reopen one, change it here in the same commit, and say why. 
 6. **The time question is asked of each part:** optimize what's for use, protect what's the point. Tools unblock, never replace. Otherwise optimizing consumes the moments it serves.
 7. **Three layers: remember, decide, look up.** People use the card; agents read the whole machine. The card stays short, and blind evals showed agents skip checks that live only in layer 3. One verdict word per state. *Verdict words are checked.*
 8. **The card is generated, never hand-edited.** One source; copies drift. *Checked.*
-9. **Personal priorities live outside the repo** (`~/.claude/durable-core/principle.md`), so the repo can be shared as is. *Checked.*
+9. **Personal priorities live outside the repo** (`~/.claude/old-growth/principle.md`), so the repo can be shared as is. *Checked.*
 10. **Checks over prose; no ADR folder.** A failing check guards a decision better than a document. Revisit if contributors start reopening settled questions.
 
 ## History
+
+### 2026-12-03 (v10.0.0: Old Growth)
+- Renamed from Durable Core to **Old Growth**, by running the name through the machine. "Durable Core" named only step 3 (and the CORE state, so "core" meant three things), collided in software (a `durable-core` package, durable.com, DuraCore), and sounded like infrastructure. Old Growth pictures the whole method: it holds across generations, gives and takes in balance, asks little from outside, and rests. It is received and looked after, never claimed to outlast anything. Most single evocative words were already taken by agent tools (Coppice, Drystone, Catenary, Levain, Selvedge, Heartwood, Even Keel); the two-word term was free everywhere. "core" stays the name of step 3 and the CORE state, and "durable core" still triggers the skill.
+- The front of the card is now: "Find what holds. / Give it enough. / Owe it little. / And rest." *Holds* adds reliability to lasting, and echoes the hold verdict. Lines 2 and 3 are the objective's two costs, the solution and the upkeep. "Depend on little" was unclear outside code; "owe it little" ties the burden to the thing. "Protect what you love" was read as a reason to keep things, said nothing about time, and fit no agent case; *rest* is the time that is the point, and stopping at the floor. "And", not "then": rest is part of the rhythm, not earned by finishing. Rejected along the way: hurry (praises rushing), chores, spend time well, owe nothing (often impossible: everything owes something).
+- The front has no footer: the name and four lines, nothing else. The back keeps the link, since its step 6 points there. The accent is moss instead of violet. No logo until a job needs one.
+- The back of the card prints **oldgrowth.page**, which forwards to the repo: short, flat renewal (owe it little), chosen over clever TLDs whose first-year promos hide higher renewals.
+- New triggers: "is X old growth?" asks for a yes-or-no grade (old growth means the core is at its floor and it owes little), and the skill invoked with nothing named runs on the current context.
+- The private principle file moves to `~/.claude/old-growth/`; `mise run install` moves an existing one and replaces the old skill link. The skill still reads the old path until then.
 
 ### 2026-12-02 (v9.1.0: light and dark)
 - The card now comes in light (paper) and dark (night) themes, rendered at 2x (2160 x 2700) as high-quality JPEG. The README switches with the reader's color scheme.

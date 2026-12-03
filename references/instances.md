@@ -125,7 +125,7 @@ flowchart TD
   PROVE -->|"floor is zero"| GONE
   BLOAT -->|"trim"| CORE
   STARVE -->|"invest up"| CORE
-  CORE -->|"hold: durable core"| CORE
+  CORE -->|"hold: at rest"| CORE
   CORE -->|"drift up"| BLOAT
   CORE -->|"drift down"| STARVE
   CORE -.->|"floor moved"| PROVE

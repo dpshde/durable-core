@@ -1,4 +1,4 @@
-# Durable Core CI/CD: depend on little. Python's standard library, git, gh, and the browser
+# Old Growth CI/CD: owe it little. Python's standard library, git, gh, and the browser
 # already on GitHub's runners. No third-party actions beyond checkout.
 name: ci
 on:
@@ -27,20 +27,20 @@ jobs:
       - name: Render the card fresh from STATE_MACHINE.md
         run: python3 scripts/make_card.py && python3 scripts/check.py
       - name: Package the skill
-        run: git archive --format=zip --prefix=durable-core/ -o durable-core.zip HEAD
+        run: git archive --format=zip --prefix=old-growth/ -o old-growth.zip HEAD
       - name: Publish the release
         env:
           GH_TOKEN: ${{ github.token }}
           REPO: ${{ github.repository }}
         run: |
           cat > notes.md <<EOF
-          Find what lasts. Give it enough: no more, no less. Depend on little. Protect what you love.
+          Find what holds. Give it enough. Owe it little. And rest.
 
-          - **durable-core.zip**: unzip into \`~/.claude/skills/\` (or any agent's skills folder)
+          - **old-growth.zip**: unzip into \`~/.claude/skills/\` (or any agent's skills folder)
           - **front/back, light/dark (.jpg)**: the card, ready to share
           - **snippet.md**: paste into any agent's instructions
 
           Locked decisions and history: https://github.com/$REPO/blob/$GITHUB_REF_NAME/CHANGELOG.md
           EOF
-          gh release create "$GITHUB_REF_NAME" durable-core.zip card/*.jpg snippet.md \
-            --title "Durable Core $GITHUB_REF_NAME" --notes-file notes.md
+          gh release create "$GITHUB_REF_NAME" old-growth.zip card/*.jpg snippet.md \
+            --title "Old Growth $GITHUB_REF_NAME" --notes-file notes.md

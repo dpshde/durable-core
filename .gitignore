@@ -4,3 +4,4 @@ IDEAS.md
 evals/*-2026-*.md
 evals/results-*.md
 .DS_Store
+__pycache__/

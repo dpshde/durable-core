@@ -1,4 +1,4 @@
-# Durable Core tasks. Run `mise tasks` to list them.
+# Old Growth tasks. Run `mise tasks` to list them.
 # Each task is a thin shortcut over a plain script or command, so nothing here needs mise to work.
 
 [tasks.decide]
@@ -8,7 +8,7 @@ run = """
 set -euo pipefail
 if [ $# -eq 0 ]; then echo 'Usage: mise run decide <anything you are deciding about>'; exit 1; fi
 if command -v claude >/dev/null; then
-  claude -p "Use the durable-core skill (or read STATE_MACHINE.md in $(pwd)). Run durable core on: $*"
+  claude -p "Use the old-growth skill (or read STATE_MACHINE.md in $(pwd)). Run Old Growth on: $*"
 else
   echo "No agent CLI found. Paste this into any AI chat, followed by: Run this on: $*"
   echo
@@ -21,10 +21,12 @@ description = "Install as a skill (symlink into ~/.claude/skills) and create you
 run = """
 #!/usr/bin/env bash
 set -euo pipefail
-skills="$HOME/.claude/skills"; target="$skills/durable-core"
+skills="$HOME/.claude/skills"; target="$skills/old-growth"
 mkdir -p "$skills"
 if [ -e "$target" ]; then echo "already installed: $target"; else ln -s "$(pwd)" "$target"; echo "installed: $target -> $(pwd)"; fi
-principle="$HOME/.claude/durable-core/principle.md"
+principle="$HOME/.claude/old-growth/principle.md"; old="$HOME/.claude/durable-core/principle.md"
+if [ ! -e "$principle" ] && [ -e "$old" ]; then mkdir -p "$(dirname "$principle")"; mv "$old" "$principle"; echo "moved $old -> $principle (the method was renamed)"; fi
+if [ -L "$skills/durable-core" ]; then rm "$skills/durable-core"; echo "removed the old link: $skills/durable-core"; fi
 if [ -e "$principle" ]; then echo "principle file exists: $principle"; else
   mkdir -p "$(dirname "$principle")"; cp principle.example.md "$principle"
   echo "created $principle: fill in your priorities with 'mise run principle'"
@@ -33,7 +35,7 @@ fi
 
 [tasks.principle]
 description = "Edit your private priorities and hard limits (never stored in this repo)"
-run = '${EDITOR:-vi} "$HOME/.claude/durable-core/principle.md"'
+run = '${EDITOR:-vi} "$HOME/.claude/old-growth/principle.md"'
 
 [tasks.snippet]
 description = "Copy the card as text, to paste into any agent's instructions (AGENTS.md, CLAUDE.md, ...)"
@@ -61,6 +63,6 @@ set -euo pipefail
 version="${1:?Usage: mise run release vX.Y.Z}"
 python3 -I scripts/check.py
 git diff --quiet && git diff --cached --quiet || { echo "Commit your changes first."; exit 1; }
-git tag -a "$version" -m "Durable Core $version" && git push origin "$version"
+git tag -a "$version" -m "Old Growth $version" && git push origin "$version"
 echo "Tagged $version. Watch the release: gh run watch"
 """

@@ -38,7 +38,7 @@ Six everyday decisions, each run through the six steps on the card. Each one sho
 - **Needs:** count the dependencies. Each one removed is upkeep removed.
 - **Verdict:** **try first**: on a branch, one cut per commit, tests green after each. *What would change my mind:* if there are no tests, write tests for the behavior first.
 
-Try it with your agent: *"Run durable core on this repo. Cut it in half without losing any behavior."*
+Try it with your agent: *"Run Old Growth on this repo. Cut it in half without losing any behavior."*
 
 ## A job offer with a long commute: **your call**, after separating
 
@@ -60,10 +60,10 @@ Try it with your agent: *"Run durable core on this repo. Cut it in half without 
 
 ## Prompts to try with your agent
 
-- "Durable core: stainless steel cup."
+- "Old Growth: stainless steel cup."
 - "Should I keep Amazon Prime? I mostly use the shipping."
 - "Which of these three apps should our team keep?"
 - "Is this $400 knife worth it over the $60 one?"
-- "Run durable core on my TODO list."
+- "Run Old Growth on my TODO list."
 - "Cut this repo in half without losing features."
 - "I'm overwhelmed by my side projects. Which ones go?"

@@ -1,4 +1,4 @@
-# Durable Core
+# Old Growth
 
 Three layers. Read only as far as you need.
 
@@ -10,12 +10,12 @@ Three layers. Read only as far as you need.
 
 ## 1. Remember
 
-> **Find what lasts.**
-> **Give it enough: no more, no less.**
-> **Depend on little.**
-> **Protect what you love.**
+> **Find what holds.**
+> **Give it enough.**
+> **Owe it little.**
+> **And rest.**
 
-Each line names a step of layer 2: *what lasts* is the core, *enough* is the floor (no more means trim, no less means invest), *depend on little* is the needs, and *what you love* is the time question. The other two steps frame them: *aim* (what you're optimizing toward) comes first, and *verdict* (what you'll do) comes last.
+Each line names a step of layer 2: *what holds* is the core, *enough* is the floor (more than enough means trim, less means invest), *owe it little* is the needs, and *rest* is the time question. Lines 2 and 3 are the two costs in the objective: what you give it (the solution) and what it keeps asking of you (the upkeep). *Rest* is part of the rhythm, not a reward for finishing: the time that is the point is never optimized, and once a thing is at its floor, you stop changing it. The other two steps frame them: *aim* (what you're optimizing toward) comes first, and *verdict* (what you'll do) comes last.
 
 ## 2. Decide: six steps (time, aim, core, floor, needs, verdict)
 
@@ -37,7 +37,7 @@ Each numbered section below expands the matching step in layer 2. This document 
 ### The function
 
 ```
-durable_core(thing, goal, person, era) → goal read, core, states, verdict, moves, flip triggers
+old_growth(thing, goal, person, era) → goal read, core, states, verdict, moves, flip triggers
 ```
 It runs the six steps, and repeats until no state changes.
 

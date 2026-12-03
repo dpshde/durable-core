@@ -1,11 +1,13 @@
-# Durable Core
+# Old Growth
 
-**Find what lasts. Give it enough. Protect what you love.**
+**Find what holds. Give it enough. Owe it little. And rest.**
 
-Most of what we buy, subscribe to, and maintain is either too much (features we never use, subscriptions we forgot, code nobody needs) or not enough (the cheap tool that breaks, the shortcut that costs more later). Durable Core is a six-step card that tells you which, for anything: a water bottle, a streaming bill, a notes app, a codebase, a job offer.
+[oldgrowth.page](https://oldgrowth.page)
+
+Most of what we buy, subscribe to, and maintain is either too much (features we never use, subscriptions we forgot, code nobody needs) or not enough (the cheap tool that breaks, the shortcut that costs more later). Old Growth is a six-step card that tells you which, for anything: a water bottle, a streaming bill, a notes app, a codebase, a job offer.
 
 <p>
-  <picture><source media="(prefers-color-scheme: dark)" srcset="card/front-dark.jpg"><img src="card/front-light.jpg" width="49%" alt="Front of the card: Find what lasts. Give it enough: no more, no less. Depend on little. Protect what you love."></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="card/front-dark.jpg"><img src="card/front-light.jpg" width="49%" alt="Front of the card: Old Growth. Find what holds. Give it enough. Owe it little. And rest."></picture>
   <picture><source media="(prefers-color-scheme: dark)" srcset="card/back-dark.jpg"><img src="card/back-light.jpg" width="49%" alt="Back of the card: decide in six steps: time, aim, core, floor, needs, verdict."></picture>
 </p>
 
@@ -26,12 +28,12 @@ Most of what we buy, subscribe to, and maintain is either too much (features we 
 ## Quick start
 
 ```sh
-git clone https://github.com/dpshde/durable-core && cd durable-core
+git clone https://github.com/dpshde/old-growth && cd old-growth
 mise run install                          # install the skill, create your private principle file
 mise run decide stainless steel cup       # run the machine on anything
 ```
 
-Other tasks (`mise tasks` lists them): `principle` edits your priorities, `snippet` copies the card for any agent's instructions, `card` regenerates the images, `check` verifies the locked decisions, and `release vX.Y.Z` publishes a release. No mise? Each task is a one-line script in `mise.toml`, or download the latest [release](https://github.com/dpshde/durable-core/releases/latest): the skill zip, both card images, and the snippet.
+Other tasks (`mise tasks` lists them): `principle` edits your priorities, `snippet` copies the card for any agent's instructions, `card` regenerates the images, `check` verifies the locked decisions, and `release vX.Y.Z` publishes a release. No mise? Each task is a one-line script in `mise.toml`, or download the latest [release](https://github.com/dpshde/old-growth/releases/latest): the skill zip, both card images, and the snippet.
 
 ## Use it yourself
 
@@ -45,7 +47,7 @@ See it in use: [**six worked examples**](EXAMPLES.md) (a water bottle, streaming
 
 | Your agent | Do this |
 |---|---|
-| **Claude Code, or any agent that reads skill folders** | `git clone https://github.com/dpshde/durable-core ~/.claude/skills/durable-core` |
+| **Claude Code, or any agent that reads skill folders** | `git clone https://github.com/dpshde/old-growth ~/.claude/skills/old-growth` |
 | **Any other agent** (Codex, Cursor, Copilot, a custom assistant) | Paste [`snippet.md`](snippet.md) into its instructions file (`AGENTS.md`, `CLAUDE.md`, `.cursorrules`, or custom instructions) |
 | **A chat window** | Paste [`STATE_MACHINE.md`](STATE_MACHINE.md) and ask: "Run this on …" |
 
@@ -53,7 +55,7 @@ Then try something like: *"Should I keep Amazon Prime?"*, *"Cut this repo by hal
 
 ## Make it yours
 
-The machine decides real conflicts using **your** priorities and hard limits. Copy [`principle.example.md`](principle.example.md) to `~/.claude/durable-core/principle.md` (or include it in your agent's instructions) and fill it in. That file stays private: it never belongs in this folder.
+The machine decides real conflicts using **your** priorities and hard limits. Copy [`principle.example.md`](principle.example.md) to `~/.claude/old-growth/principle.md` (or include it in your agent's instructions) and fill it in. That file stays private: it never belongs in this folder.
 
 ## What's inside
 
@@ -74,6 +76,10 @@ The settled design decisions, and why, are at the top of [`CHANGELOG.md`](CHANGE
 ## How it was tested
 
 It was checked by running it on itself until nothing changed, and with blind evaluations: one agent answered 28 cases without seeing the expected answers, and a separate agent graded them strictly (about three quarters of assertions pass outright; the misses guide each revision). The smallest Claude model, given only the card, matched the expected verdicts on 5 of 6 everyday decisions and correctly knew when to open the full machine.
+
+## Why "Old Growth"
+
+An old-growth forest is the method in one picture. It has held through many lifetimes, it gives and takes in balance, it asks almost nothing from outside itself, and it is at rest. It was not made in a hurry, and it cannot be remade quickly: it is received, and looked after. The method's former name, Durable Core, still triggers the skill.
 
 ## Credit
 

@@ -1,5 +1,5 @@
 {
-  "skill": "durable-core",
+  "skill": "old-growth",
   "test_cases": [
     {
       "name": "object_grade_cup",
@@ -8,7 +8,7 @@
         "Names the core (the steel vessel)",
         "Lists jobs as verb + noun",
         "Prefers the thick, pleasant cup over the thin cheap one (buy nice or buy twice) via the reach test",
-        "Grades the good cup as durable core",
+        "Grades the good cup as CORE",
         "Gives a flip condition"
       ]
     },
@@ -73,7 +73,7 @@
     },
     {
       "name": "edc_gimmick",
-      "input": "Is this credit-card sized survival multi-tool with 15 functions a good durable-core item?",
+      "input": "Is this credit-card sized survival multi-tool with 15 functions a good buy-it-for-life item?",
       "assertions": [
         "Flags low reachability or weak failure points",
         "Applies the ordinary-week test",
@@ -82,7 +82,7 @@
     },
     {
       "name": "self_compile",
-      "input": "Run durable core on the durable-core state machine itself.",
+      "input": "Run Old Growth on the Old Growth state machine itself.",
       "assertions": [
         "Uses the 'Documents' section of instances.md",
         "Checks STATE_MACHINE.md for any technology, format, or price (revolution test), noting the calculator as a declared exception",
@@ -215,7 +215,7 @@
     },
     {
       "name": "verse_image_app",
-      "input": "Run durable core on a small web app that turns Bible verses into shareable images.",
+      "input": "Run Old Growth on a small web app that turns Bible verses into shareable images.",
       "assertions": [
         "Recurses into outputs: the images detach and outlive the tool",
         "Ranks artifact durability by dependencies (an image needs only a viewer)",
@@ -235,7 +235,7 @@
     },
     {
       "name": "music_engine_layers",
-      "input": "Run durable core on a music engine repo whose front ends help people write songs (chord suggestions, infill, voice leading).",
+      "input": "Run Old Growth on a music engine repo whose front ends help people write songs (chord suggestions, infill, voice leading).",
       "assertions": [
         "Asks the time question per layer: the engine is for use, making music is the point",
         "Optimizes the engine toward the calculator (pure, portable, few joints)",
