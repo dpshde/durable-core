@@ -35,12 +35,13 @@ jobs:
       - uses: actions/upload-pages-artifact@v3
         with:
           path: site
+      # Seen repeatedly: the artifact uploads, then the deploy reports zero artifacts in the run, and a
+      # re-run fixes it. So the first attempt is allowed to fail quietly and one retry decides the job.
       - id: deploy
         uses: actions/deploy-pages@v4
-      # Twice seen: the artifact uploads, then the deploy reports it can't find it. One bounded retry,
-      # because a flaky deploy is friction the person would otherwise have to notice and fix by hand.
+        continue-on-error: true
       - name: Retry the deploy once
-        if: failure()
+        if: steps.deploy.outcome == 'failure'
         uses: actions/deploy-pages@v4
 
   release:
