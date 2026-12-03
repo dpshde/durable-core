@@ -256,15 +256,13 @@ Layer 3, the full machine for edge cases: {REPO_URL}/blob/main/STATE_MACHINE.md
 
 # ---------- the page ----------
 
-# An oldgrowth is not a tree, it is a stand, so the mark is three trees at different heights: a treeline
-# rather than one billowy crown, standing on a ground line rather than ending in mid-air. Drawn solid,
-# because at 16px only a solid silhouette survives, and checked in a rendered tab strip in both themes.
+# An oldgrowth is not a tree, it is a stand, so the mark is three trunks under one closed canopy: the
+# canopy is what makes a forest old, and it rises in three uneven crowns rather than one billowy dome.
+# The ground line holds the trunks. Drawn solid, because at 16px only a solid silhouette survives.
 FAVICON = ('<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32">'
            '<style>*{fill:%s}@media (prefers-color-scheme:dark){*{fill:%s}}</style>'
-           '<ellipse cx="7.6" cy="11.4" rx="5.6" ry="3.9"/>'
-           '<ellipse cx="16.2" cy="8.2" rx="6.4" ry="4.6"/>'
-           '<ellipse cx="24.4" cy="11.8" rx="5.6" ry="3.9"/>'
-           '<path d="M6.1 12h3v15.6h-3zM14.8 9h3v18.6h-3zM22.9 12.4h3V27.6h-3z"/>'
+           '<path d="M1.8 16.6C1.8 13.2 3.5 10.3 6 9 6.4 6 9 3.8 11.9 4 13 2.2 15 1.6 16.5 1.7 18.2 1.6 20.2 2.2 21.3 4c2.9-.2 5.5 2 5.9 5 2.5 1.3 4.2 4.2 4.2 7.6 0 1-.2 2-.6 2.8H2.4c-.4-.8-.6-1.8-.6-2.8Z"/>'
+           '<path d="M6.6 17h3v10.2h-3zM14.6 17h3v10.2h-3zM22.4 17h3v10.2h-3z"/>'
            '<rect x="2.2" y="27.2" width="27.6" height="2.6" rx="1.3"/></svg>')
 
 
