@@ -17,6 +17,14 @@ Each is settled. To reopen one, change it here in the same commit, and say why. 
 
 ## History
 
+### 2026-12-03 (v10.3.0: one example per word)
+- The examples were graded as a teaching set: it should give the card's whole vocabulary in the fewest examples. Five of the seven held as they were; two moves were needed.
+  - **Added** a chef's knife at $400: the set's only try first, and its only decision whose floor can't be known without a trial. It also shows the price trap: if a $60 knife you'd choose again cuts as well, the rest is decoration.
+  - **Refiled** the notes app from "aim" (a step) to **let go** (the app is the consumable, the notes are carried out). No new text; the set's only let-go finally names itself.
+  - **Reordered** the seven by the state table, so the list on the page reads as the table.
+  - Not added, on purpose: hard limits (layer 3, not the card), and flip triggers (every example already ends with one).
+- The prompts list stays in EXAMPLES.md, for reading on GitHub; the page renders only the worked examples.
+
 ### 2026-12-03 (v10.2.0: examples on the page)
 - oldgrowth.page gains a second page beneath the card: the worked examples, generated from EXAMPLES.md like the card is from STATE_MACHINE.md. The scroll between the two snaps (all of one page or all of the other), and neither page scrolls inside. Examples show one at a time, because six full runs never fit one screen: the list on the left when wide, previous and next when narrow. Editing EXAMPLES.md now requires regenerating, and the check fails on a stale page.
 

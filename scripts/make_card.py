@@ -446,6 +446,14 @@ CHEVRON = '<svg viewBox="0 0 16 16" aria-hidden="true"><path d="{d}" fill="none"
 CHEVRONS = {"down": "M4 6.5 8 10.5l4-4", "up": "M4 9.5 8 5.5l4 4", "prev": "M9.5 4 5.5 8l4 4", "next": "M6.5 4l4 4-4 4"}
 
 
+def cap(text):
+    """Uppercase the first letter, even when the text opens with **bold** or *italic* markup."""
+    for i, ch in enumerate(text):
+        if ch.isalpha():
+            return text[:i] + ch.upper() + text[i + 1:]
+    return text
+
+
 def inline(text):
     """The little markdown EXAMPLES.md uses: **bold** and *italic*."""
     text = escape(text, quote=False)
@@ -483,7 +491,7 @@ def site_html(front, back, examples):
     for k, (name, verdict, ex_steps) in enumerate(examples):
         names += (f'<li><button type="button" aria-controls="ex-{k + 1}" aria-current="{str(k == 0).lower()}">'
                   f"{escape(name)}<small>{escape(verdict.split(',')[0])}</small></button></li>")
-        items = "".join(f"<li><b><span>{i}</span>{escape(s)}</b>{inline(t[0].upper() + t[1:])}</li>" for i, (s, t) in enumerate(ex_steps, 1))
+        items = "".join(f"<li><b><span>{i}</span>{escape(s)}</b>{inline(cap(t))}</li>" for i, (s, t) in enumerate(ex_steps, 1))
         articles += (
             f'<article class="face ex" id="ex-{k + 1}" aria-label="{escape(name)}"{"" if k == 0 else " hidden"}>'
             f'<p class="label">Example {k + 1} of {len(examples)}</p><div class="rule"></div>'
