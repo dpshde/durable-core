@@ -256,15 +256,16 @@ Layer 3, the full machine for edge cases: {REPO_URL}/blob/main/STATE_MACHINE.md
 
 # ---------- the page ----------
 
-# An oldgrowth is not a tree, it is a stand: three separate trees at different heights, so the top reads as
-# a treeline and not as one cloud. Each crown is three lobes, so it reads as leaves. A ground line holds
-# the trunks, so they don't read as rain. Drawn solid, because at 16px only a solid silhouette survives.
+# An oldgrowth is not a tree, it is a stand: three separate trees at different heights whose crowns overlap,
+# as neighbouring crowns do in an old forest, while each keeps its own three-lobed silhouette and trunk. The
+# uneven top reads as a treeline, not a cloud; the ground line holds the trunks, so they don't read as rain.
+# Drawn solid, because at 16px only a solid silhouette survives.
 FAVICON = ('<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32">'
            '<style>*{fill:%s}@media (prefers-color-scheme:dark){*{fill:%s}}</style>'
-           '<circle cx="4.4" cy="13.4" r="2.9"/><circle cx="8.2" cy="13.4" r="2.9"/><circle cx="6.3" cy="10.2" r="3.3"/>'
-           '<circle cx="13.6" cy="10.4" r="3.1"/><circle cx="18.4" cy="10.4" r="3.1"/><circle cx="16" cy="6.6" r="3.7"/>'
-           '<circle cx="23.8" cy="13.6" r="2.9"/><circle cx="27.6" cy="13.6" r="2.9"/><circle cx="25.7" cy="10.4" r="3.3"/>'
-           '<path d="M4.9 14h2.8v13.6H4.9zM14.6 11h2.8v16.6h-2.8zM24.3 14.2h2.8v13.4h-2.8z"/>'
+           '<circle cx="4.6" cy="13" r="3.3"/><circle cx="9" cy="13" r="3.3"/><circle cx="6.8" cy="9.4" r="3.6"/>'
+           '<circle cx="13.3" cy="9.8" r="3.5"/><circle cx="18.7" cy="9.8" r="3.5"/><circle cx="16" cy="5.6" r="4"/>'
+           '<circle cx="23" cy="13.2" r="3.3"/><circle cx="27.4" cy="13.2" r="3.3"/><circle cx="25.2" cy="9.6" r="3.6"/>'
+           '<path d="M5.5 13.4h2.6v14.2H5.5zM14.7 10.2h2.6v17.4h-2.6zM23.9 13.6h2.6v14H23.9z"/>'
            '<rect x="1.6" y="27.2" width="28.8" height="2.6" rx="1.3"/></svg>')
 
 

@@ -17,6 +17,9 @@ Each is settled. To reopen one, change it here in the same commit, and say why. 
 
 ## History
 
+### 2026-12-03 (v10.3.7: crowns that overlap)
+- Three separate trees, with the lobed crowns enlarged and pulled inward so each overlaps its neighbour, as crowns do in an old forest. Each tree keeps its own silhouette and trunk. More overlap was tried and rejected: past a point the three crowns merge back into the single canopy already ruled out.
+
 ### 2026-12-03 (v10.3.6: three trees, bushier)
 - Back to three separate trees, as chosen; the closed canopy in v10.3.5 merged them, which was not asked for. Each crown is now three lobes instead of one flat oval, so each tree reads as leafy rather than as a mushroom, and the stand still reads as a treeline on a ground line.
 
