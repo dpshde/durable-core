@@ -17,6 +17,9 @@ Each is settled. To reopen one, change it here in the same commit, and say why. 
 
 ## History
 
+### 2026-12-03 (v10.3.4: a treeline, not a cloud)
+- The four-trunk stand read as a cloud with rain. Both readings came from the geometry: one billowy crown says cloud, and thin trunks ending in mid-air say rain. The mark is now three trees at different heights, each crown sitting on its own trunk, standing on a ground line. Uneven crowns say treeline; the ground line says the trunks are held. Three shapes that are one silhouette at 16px.
+
 ### 2026-12-03 (v10.3.3: the mark is a stand, not a tree)
 - Graded the mark against the machine, per the standing rule that a symbol has to pass: the single tree was **STARVE** on the job that matters. One tree is a planted specimen, managed and watched, which is the opposite picture of old growth; it also marks landscaping, forestry, and file trees, so it identifies nothing. A stand under one closed canopy is what makes a forest old, and it holds at 16px as a solid silhouette. Everything else about the mark was already at floor: one generated shape, no second file, no upkeep, legible on light and dark from inside the SVG.
 
