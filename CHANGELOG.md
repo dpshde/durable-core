@@ -17,6 +17,9 @@ Each is settled. To reopen one, change it here in the same commit, and say why. 
 
 ## History
 
+### 2026-12-03 (v10.2.0: examples on the page)
+- oldgrowth.page gains a second page beneath the card: the worked examples, generated from EXAMPLES.md like the card is from STATE_MACHINE.md. The scroll between the two snaps (all of one page or all of the other), and neither page scrolls inside. Examples show one at a time, because six full runs never fit one screen: the list on the left when wide, previous and next when narrow. Editing EXAMPLES.md now requires regenerating, and the check fails on a stale page.
+
 ### 2026-12-03 (v10.1.0: art is the point)
 - A test run graded a well-made film, watched by a couple after their toddler was asleep, as "let go". The run broke three rules (it guessed a harder goal, counted the runtime as cost, and said "let go" for a function that was only below the floor in one condition), and two gaps in the machine made that easy. Fixed in layer 3; the card is unchanged:
   - Step 1: *the point* now names beholding (a story, music, or a painting taken in for its own sake). Making things was listed; receiving them wasn't.
