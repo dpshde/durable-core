@@ -17,6 +17,9 @@ Each is settled. To reopen one, change it here in the same commit, and say why. 
 
 ## History
 
+### 2026-12-03 (v10.3.3: the mark is a stand, not a tree)
+- Graded the mark against the machine, per the standing rule that a symbol has to pass: the single tree was **STARVE** on the job that matters. One tree is a planted specimen, managed and watched, which is the opposite picture of old growth; it also marks landscaping, forestry, and file trees, so it identifies nothing. A stand under one closed canopy is what makes a forest old, and it holds at 16px as a solid silhouette. Everything else about the mark was already at floor: one generated shape, no second file, no upkeep, legible on light and dark from inside the SVG.
+
 ### 2026-12-03 (v10.3.2: the favicon is an oldgrowth)
 - The ring was a symbol standing in for the thing; the mark is now the thing itself: a broad, lobed crown on a trunk that widens at the base. That silhouette is what separates old growth from the pointed sapling every other mark uses, and it is the picture the README opens with. Drawn as a solid silhouette because at 16px only solids survive, and checked in a rendered tab strip in both themes before it was committed.
 

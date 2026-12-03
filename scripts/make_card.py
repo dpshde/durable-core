@@ -256,12 +256,13 @@ Layer 3, the full machine for edge cases: {REPO_URL}/blob/main/STATE_MACHINE.md
 
 # ---------- the page ----------
 
-# An oldgrowth: a broad, lobed crown on a trunk that widens at the base, not the pointed sapling every
-# other mark uses. Drawn solid, because at 16px only a solid silhouette survives. Checked in a real tab strip.
+# An oldgrowth is not a tree, it is a stand: many trunks under one closed canopy, which is what makes it old.
+# A single tree is a planted specimen, the opposite picture. Drawn solid, because at 16px only a solid
+# silhouette survives, and checked in a rendered tab strip in both themes.
 FAVICON = ('<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32">'
            '<style>path{fill:%s}@media (prefers-color-scheme:dark){path{fill:%s}}</style>'
-           '<path d="M16 1.9c3.3 0 6.1 1.3 7.7 3.3 1 .1 1.9.4 2.7.9 1.7 1.2 1.8 3.3.9 4.8-.5 1-1.5 1.7-2.7 2.1.1.4.2.9.2 1.3H7.2c0-.4.1-.9.2-1.3-1.2-.4-2.2-1.1-2.7-2.1-.9-1.5-.8-3.6.9-4.8.8-.5 1.7-.8 2.7-.9C9.9 3.2 12.7 1.9 16 1.9Z"/>'
-           '<path d="M14.3 13.9h3.4v9.4l5.1 4.3h-4.9L16 26.1l-1.9 1.5H9.2l5.1-4.3z"/></svg>')
+           '<path d="M1.8 17.4c0-4.4 2.9-8.1 6.6-9.2 1-3.1 4-5.4 7.6-5.4s6.6 2.3 7.6 5.4c3.7 1.1 6.6 4.8 6.6 9.2 0 1-.1 1.9-.4 2.8H2.2c-.3-.9-.4-1.8-.4-2.8Z"/>'
+           '<path d="M6.6 19.2h3.2v10.6H6.6zM14.6 19.2h2.8v10.6h-2.8zM22.2 19.2h3.2v10.6h-3.2z"/></svg>')
 
 
 SITE_TEMPLATE = """<!DOCTYPE html>
