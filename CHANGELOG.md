@@ -17,6 +17,13 @@ Each is settled. To reopen one, change it here in the same commit, and say why. 
 
 ## History
 
+### 2026-12-03 (v10.1.0: art is the point)
+- A test run graded a well-made film, watched by a couple after their toddler was asleep, as "let go". The run broke three rules (it guessed a harder goal, counted the runtime as cost, and said "let go" for a function that was only below the floor in one condition), and two gaps in the machine made that easy. Fixed in layer 3; the card is unchanged:
+  - Step 1: *the point* now names beholding (a story, music, or a painting taken in for its own sake). Making things was listed; receiving them wasn't.
+  - Step 2: time that is the point counts as value returned, never as cost. And when a guess about the person's situation would flip the verdict, ask it with a default or give the verdict for each reading.
+  - Step 4: a function that fails only under one condition is a separation, not a let go.
+- New eval: art_is_the_point.
+
 ### 2026-12-03 (v10.0.0: Old Growth)
 - Renamed from Durable Core to **Old Growth**, by running the name through the machine. "Durable Core" named only step 3 (and the CORE state, so "core" meant three things), collided in software (a `durable-core` package, durable.com, DuraCore), and sounded like infrastructure. Old Growth pictures the whole method: it holds across generations, gives and takes in balance, asks little from outside, and rests. It is received and looked after, never claimed to outlast anything. Most single evocative words were already taken by agent tools (Coppice, Drystone, Catenary, Levain, Selvedge, Heartwood, Even Keel); the two-word term was free everywhere. "core" stays the name of step 3 and the CORE state, and "durable core" still triggers the skill.
 - The front of the card is now: "Find what holds. / Give it enough. / Owe it little. / And rest." *Holds* adds reliability to lasting, and echoes the hold verdict. Lines 2 and 3 are the objective's two costs, the solution and the upkeep. "Depend on little" was unclear outside code; "owe it little" ties the burden to the thing. "Protect what you love" was read as a reason to keep things, said nothing about time, and fit no agent case; *rest* is the time that is the point, and stopping at the floor. "And", not "then": rest is part of the rhythm, not earned by finishing. Rejected along the way: hurry (praises rushing), chores, spend time well, owe nothing (often impossible: everything owes something).

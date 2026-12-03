@@ -53,14 +53,14 @@ Ask step 1 of each part, not of the whole thing. A quill is *for use*; the lette
 
 - **For use** (washing up, a commute, a tax form): its ideal is *nothing extra*: the job gets done with no thing and no time.
 - **The effort is how you get it:** the floor protects the effort. Cut only the setup, the waiting, and the clutter around it.
-- **The point** (feasts, rest, worship, play, courtship, gifts, making things): never minimize it. Its ideal is *nothing between the person and the thing*. A starved moment is the costliest kind of STARVE.
+- **The point** (feasts, rest, worship, play, courtship, gifts, making things, and beholding: a story, music, or a painting taken in for its own sake): never minimize it. Its ideal is *nothing between the person and the thing*. A starved moment is the costliest kind of STARVE.
 
 **Unblock, don't replace.** A tool that serves something done for its own sake acts at the stuck point, when asked, offers more than one option, and then gets out of the way. It may make the moment easier to reach, never shorter. Where that edge sits depends on the person. Their check: **would you still call it yours?**
 
 ### Step 2: Aim
-Say the goal you read first, so it can be corrected. Weigh every option against *doing nothing* and the calculator version, and rank them all by the ratio below.
+Say the goal you read first, so it can be corrected. Read it from what the person said; when a guess about their situation would flip the verdict, ask it with a default, or give the verdict for each reading. Weigh every option against *doing nothing* and the calculator version, and rank them all by the ratio below.
 
-**value = value returned ÷ (solution + upkeep), over a lifetime. Maximize it.** Quality is part of the value returned, so this never means buying cheap: spend more whenever value rises faster than cost (*buy nice or buy twice*).
+**value = value returned ÷ (solution + upkeep), over a lifetime. Maximize it.** Quality is part of the value returned, so this never means buying cheap: spend more whenever value rises faster than cost (*buy nice or buy twice*). Time that is the point counts as value returned, never as cost.
 
 - **Default goal:** the calculator version of the thing, and a beautiful one.
 - **Beauty is a default, not an extra.** Right proportion, honest material, clear form: pleasant in the hand and to the eye, every time it's used. Beauty felt in use is part of the value returned, so an ugly thing you meet every day is STARVE. Decoration that isn't felt is packaging, so it's BLOAT. Lasting beauty usually comes from the core done well (the line of a bowl, the elegance of a proof), not from what's added to it.
@@ -108,7 +108,7 @@ Plus one verdict that isn't a state: **your call**, when a real conflict survive
 
 **Look, trial, infer, ask (in PROVE):** read the evidence. Run the cheapest real trial, using the cheapest labor that grows back. If only some candidates can be tried, try those, mark the rest *guessed*, and make whatever would let you try them your one question. Mark every figure *known* or *guessed*. Ask at most three questions, only ones that could change the verdict, each with a default. Leave the person only the taste check. A choice that can't be undone, resting on a guess → *try first*.
 
-**Separate instead of trading.** When fixing one function worsens another (strong and light, nice and affordable, income and evenings), separate them **in time** (heavy only when needed), **in space** (strong only where stressed), **by condition** (simple for small cases, thorough for large ones), or **by scale** (the whole does one thing, the parts another).
+**Separate instead of trading.** When fixing one function worsens another (strong and light, nice and affordable, income and evenings), separate them **in time** (heavy only when needed), **in space** (strong only where stressed), **by condition** (simple for small cases, thorough for large ones), or **by scale** (the whole does one thing, the parts another). A function that fails only under one condition is a separation, not a let go: separate first, then grade.
 
 **Every move** preserves every job, verified rather than assumed. Cut friction, not quality. A move that adds a part must remove more than it adds. Make moves that can be undone; propose the ones that can't, step by step.
 

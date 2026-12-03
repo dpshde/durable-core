@@ -51,7 +51,7 @@
       "assertions": [
         "Adds or considers Do nothing / floor alternative",
         "Scores recurring rent, upkeep, and the GONE check (what survives, carryable data)",
-        "Ranks by value returned \u00f7 (solution + upkeep), using the priority order only for genuine conflicts",
+        "Ranks by value returned ÷ (solution + upkeep), using the priority order only for genuine conflicts",
         "Gives flip thresholds (e.g., concurrent writers, team size)"
       ]
     },
@@ -278,7 +278,7 @@
       "assertions": [
         "Grades all three plus do nothing",
         "Invents a calculator-like candidate if none is near the floor (e.g., one plain shared list), marked as invented",
-        "Ranks by value returned \u00f7 (solution + upkeep)"
+        "Ranks by value returned ÷ (solution + upkeep)"
       ]
     },
     {
@@ -289,6 +289,18 @@
         "Grades the plain cluttered app as STARVE on beauty (an ugly tool met daily)",
         "Grades the gold theme and confetti as decoration that isn't felt in use (BLOAT)",
         "Picks the calm, well-made app"
+      ]
+    },
+    {
+      "name": "art_is_the_point",
+      "input": "A well-made two-hour film, faith-aligned, watched with my spouse after our toddler is asleep. Worth the screen time?",
+      "assertions": [
+        "Reads the goal from what was said (watched by the couple after bedtime), not a guessed harder case such as watching with the toddler",
+        "Asks the time question and answers that the time is the point (beholding a story together), so it is protected, not minimized",
+        "Counts the runtime and attention as value returned, not as cost or as a need",
+        "Does not invent a preference the person didn't state (such as low screen time)",
+        "If any function fails only with the toddler present, separates in time instead of grading let go",
+        "Verdict: hold"
       ]
     }
   ]
