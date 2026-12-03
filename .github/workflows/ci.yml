@@ -37,6 +37,11 @@ jobs:
           path: site
       - id: deploy
         uses: actions/deploy-pages@v4
+      # Twice seen: the artifact uploads, then the deploy reports it can't find it. One bounded retry,
+      # because a flaky deploy is friction the person would otherwise have to notice and fix by hand.
+      - name: Retry the deploy once
+        if: failure()
+        uses: actions/deploy-pages@v4
 
   release:
     if: startsWith(github.ref, 'refs/tags/v')
